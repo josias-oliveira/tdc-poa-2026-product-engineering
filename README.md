@@ -119,6 +119,18 @@ Se não resolver, levante a mão.
 
 Daqui a 7 dias, abra o plano de medição, olhe os dados e decida se vale continuar, ajustar ou parar.
 
+### Próximo passo: levar o produto para o GitHub
+
+Hoje o Claude publicou o produto por você. Quando ele passar a ter gente usando todo dia, cada mudança deve seguir este caminho:
+
+1. **Branch:** uma cópia para mexer sem quebrar o que está no ar.
+2. **Commit:** cada mudança salva, com uma mensagem dizendo o quê e por quê.
+3. **Pull request:** o pedido para juntar a mudança na versão oficial. Alguém, ou um agente, revisa.
+4. **Merge na main:** aprovado, entra na versão oficial.
+5. **Deploy:** um serviço como a Vercel publica sozinho a partir da main.
+
+Para começar: crie uma conta em https://github.com, leia o guia https://docs.github.com/pt/get-started e peça ao Claude Code para abrir o seu primeiro pull request junto com você.
+
 ## Arquivos
 
 - [`product-engineering-workshop.zip`](product-engineering-workshop.zip): a skill para instalar
