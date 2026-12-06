@@ -2,6 +2,12 @@
 
 Materiais do workshop **"Product Engineering: da ideia ao primeiro produto funcional"**.
 
+| | |
+|---|---|
+| **Slides** | [Abrir a apresentação](https://josias-oliveira.github.io/tdc-poa-2026-product-engineering/) |
+| **Skill** | [`product-engineering-workshop.zip`](product-engineering-workshop.zip) · como instalar em [Antes do workshop](#antes-do-workshop-15-min-em-casa) |
+| **Contato** | [josias.work](https://josias.work) |
+
 No fim do workshop, cada pessoa sai com:
 
 1. Uma **spec de uma página**
